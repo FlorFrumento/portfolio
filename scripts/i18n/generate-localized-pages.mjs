@@ -223,7 +223,7 @@ const buildHeaderMarkup = (dictionary, locale, page, routeTranslations, options 
   }).join("");
 
   const localizedPageRoute = getLocalizedPagePath(page.id, locale, routeTranslations, i18nConfig, { explicit });
-  const explicitEsHref = getLocalizedPagePath(page.id, "es", routeTranslations, i18nConfig, { explicit: true });
+  const spanishHref = getLocalizedPagePath(page.id, "es", routeTranslations, i18nConfig);
   const explicitEnHref = getLocalizedPagePath(page.id, "en", routeTranslations, i18nConfig, { explicit: true });
 
   return `<div class="header-inner">
@@ -238,7 +238,7 @@ const buildHeaderMarkup = (dictionary, locale, page, routeTranslations, options 
           ${links}
         </nav>
         <div class="locale-switcher" aria-label="${header.localeSwitcherLabel}" data-locale-switcher data-page-id="${page.id}" data-current-path="${localizedPageRoute}">
-          <a href="${explicitEsHref}" hreflang="es" lang="es" data-locale-link="es"${locale === "es" ? ' aria-current="true"' : ""}>${header.locales.es}</a>
+          <a href="${spanishHref}" hreflang="es" lang="es" data-locale-link="es"${locale === "es" ? ' aria-current="true"' : ""}>${header.locales.es}</a>
           <a href="${explicitEnHref}" hreflang="en" lang="en" data-locale-link="en"${locale === "en" ? ' aria-current="true"' : ""}>${header.locales.en}</a>
         </div>
       </div>

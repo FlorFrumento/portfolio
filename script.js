@@ -102,7 +102,7 @@ const renderSiteHeader = () => {
   ["es", "en"].forEach((locale) => {
     const link = document.createElement("a");
     const pageId = localeSwitcher.dataset.pageId;
-    const localizedPagePath = getLocalizedRoute(pageId, locale, { explicit: true });
+    const localizedPagePath = getLocalizedRoute(pageId, locale);
     const localizedHash = pageId === "home" ? localizeHash(window.location.hash, locale) : "";
     link.href = pageId === "home" && window.location.hash
       ? `${localizedPagePath}${localizedHash}`
@@ -138,7 +138,7 @@ const syncLocaleSwitcher = () => {
     switcher.dataset.pageId = pageId;
     switcher.querySelectorAll("[data-locale-link]").forEach((link) => {
       const locale = link.dataset.localeLink;
-      const localizedPagePath = getLocalizedRoute(pageId, locale, { explicit: true });
+      const localizedPagePath = getLocalizedRoute(pageId, locale);
       const localizedHash = pageId === "home" ? localizeHash(currentHash, locale) : "";
       link.href = pageId === "home" && currentHash
         ? `${localizedPagePath}${localizedHash}`

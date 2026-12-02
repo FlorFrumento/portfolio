@@ -1,6 +1,78 @@
 {
   "hosting": {
     "public": "dist",
+    "redirects": [
+      {
+        "source": "/casos/banner-nubecommerce.html",
+        "destination": "/casos/banner-nubecommerce/",
+        "type": 301
+      },
+      {
+        "source": "/casos/carrito-amazon.html",
+        "destination": "/casos/carrito-amazon/",
+        "type": 301
+      },
+      {
+        "source": "/casos/ristretto.html",
+        "destination": "/casos/ristretto/",
+        "type": 301
+      },
+      {
+        "source": "/casos/cta-migrar-tienda.html",
+        "destination": "/casos/cta-migrar-tienda/",
+        "type": 301
+      },
+      {
+        "source": "/casos/recursos-descargables.html",
+        "destination": "/casos/recursos-descargables/",
+        "type": 301
+      },
+      {
+        "source": "/casos/giraflor.html",
+        "destination": "/casos/mi-portfolio/",
+        "type": 301
+      },
+      {
+        "regex": "^/es/?$",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "regex": "^/es/sobre-mi/?$",
+        "destination": "/sobre-mi/",
+        "type": 301
+      },
+      {
+        "regex": "^/es/casos/banner-nubecommerce/?$",
+        "destination": "/casos/banner-nubecommerce/",
+        "type": 301
+      },
+      {
+        "regex": "^/es/casos/carrito-amazon/?$",
+        "destination": "/casos/carrito-amazon/",
+        "type": 301
+      },
+      {
+        "regex": "^/es/casos/cta-migrar-tienda/?$",
+        "destination": "/casos/cta-migrar-tienda/",
+        "type": 301
+      },
+      {
+        "regex": "^/es/casos/recursos-descargables/?$",
+        "destination": "/casos/recursos-descargables/",
+        "type": 301
+      },
+      {
+        "regex": "^/es/casos/ristretto/?$",
+        "destination": "/casos/ristretto/",
+        "type": 301
+      },
+      {
+        "regex": "^/es/casos/mi-portfolio/?$",
+        "destination": "/casos/mi-portfolio/",
+        "type": 301
+      }
+    ],
     "ignore": [
       "firebase.json",
       "**/.*",
